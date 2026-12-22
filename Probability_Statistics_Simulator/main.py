@@ -18,13 +18,19 @@ while True:
         case "1":
             print("Opening Descriptive Statistics...")
 
+            import statistics_engine
+            statistics_engine.main()
+
 
         case "2":
             print("Opening Probability Calculator...")
 
+            from probability_calculator import probability_calculator
+            probability_calculator.main()
+
         case "3":
             print("Opening Probability Distributions...")
-
+            
         case "4":
             print("Opening Random Simulations...")
 
