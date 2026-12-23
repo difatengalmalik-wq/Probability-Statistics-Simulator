@@ -30,6 +30,8 @@ while True:
 
         case "3":
             print("Opening Probability Distributions...")
+            import distribution_engine
+            distribution_engine.bernoulli_distribution()
             
         case "4":
             print("Opening Random Simulations...")
